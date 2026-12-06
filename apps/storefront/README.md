@@ -60,7 +60,7 @@
 
 ## Getting Started
 
-First, run the development server:
+First, copy `.env.example` to `.env` and set `VENDURE_SHOP_API_URL` (for example `http://localhost:3000/shop-api`) and `REVALIDATION_SECRET`, then run the development server:
 
 ```bash
 npm run dev
@@ -68,7 +68,7 @@ npm run dev
 
 Open [http://localhost:3001](http://localhost:3001) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+You can start editing the page by modifying `src/app/[locale]/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 

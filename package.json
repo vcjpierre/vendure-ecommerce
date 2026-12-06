@@ -17,7 +17,7 @@
     "start:storefront": "npm run start -w storefront"
   },
   "devDependencies": {
-    "concurrently": "^9.2.4"
+    "concurrently": "^10.1.0"
   }
 }
 

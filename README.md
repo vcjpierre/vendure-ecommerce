@@ -16,6 +16,44 @@ vendure-ecommerce/
 
 ## Getting Started
 
+### Prerequisites & Environment
+
+1. Install dependencies from the repository root:
+
+```bash
+npm install
+```
+
+2. Create `apps/server/.env` with your local server and database configuration (matching `apps/server/docker-compose.yml` defaults):
+
+```env
+APP_ENV=dev
+PORT=3000
+COOKIE_SECRET=change-me
+SUPERADMIN_USERNAME=superadmin
+SUPERADMIN_PASSWORD=superadmin
+DB_HOST=localhost
+DB_PORT=6543
+DB_NAME=vendure
+DB_USERNAME=vendure
+DB_PASSWORD=q2MHZQIpi4O2bT3Rxi4ZNw
+DB_SCHEMA=public
+```
+
+3. Create `apps/storefront/.env` from `apps/storefront/.env.example`:
+
+```bash
+cp apps/storefront/.env.example apps/storefront/.env
+```
+
+4. Start PostgreSQL (using Docker Compose or Kiri Compose):
+
+```bash
+docker compose -f apps/server/docker-compose.yml up -d postgres_db
+# or with Kiri:
+kiri compose -f apps/server/docker-compose.yml up -d postgres_db
+```
+
 ### Development
 
 Start both the server and storefront in development mode:
@@ -49,6 +87,8 @@ Use these credentials to log in to the Vendure Dashboard:
 - **Password**: superadmin
 
 ## Production Build
+
+> Make sure `apps/storefront/.env` is configured and the Vendure Shop API is reachable when building the storefront (Next.js prerenders pages against the Shop API).
 
 Build all packages:
 

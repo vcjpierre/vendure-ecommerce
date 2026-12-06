@@ -91,12 +91,14 @@ and [Linux](https://docs.docker.com/desktop/install/linux/).
 You can start the services with:
 
 ```shell
-docker-compose up <service>
+docker compose up -d <service>
 
 # examples:
-docker-compose up postgres_db
-docker-compose up redis
+docker compose up -d postgres_db
+docker compose up -d redis
 ```
+
+Also create `.env` in `apps/server/` (loaded via `dotenv/config` in `src/vendure-config.ts`) with `APP_ENV=dev`, `PORT`, `COOKIE_SECRET`, `SUPERADMIN_USERNAME`, `SUPERADMIN_PASSWORD`, and `DB_*` matching `docker-compose.yml`. When `APP_ENV=dev`, TypeORM `synchronize` is enabled automatically for initial schema creation.
 
 ## Plugins
 
