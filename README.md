@@ -1,4 +1,4 @@
-# my-shop
+# vendure-ecommerce
 
 A full-stack e-commerce application built with [Vendure](https://www.vendure.io/) and [Next.js](https://nextjs.org/).
 

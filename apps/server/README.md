@@ -1,4 +1,4 @@
-# my-shop
+# vendure-ecommerce
 
 This project was generated with [`@vendure/create`](https://github.com/vendurehq/vendure/tree/master/packages/create).
 
