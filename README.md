@@ -2,6 +2,20 @@
 
 A full-stack e-commerce application built with [Vendure](https://www.vendure.io/) and [Next.js](https://nextjs.org/).
 
+## Screenshots
+
+### Storefront Home
+
+![Storefront Home](docs/screenshots/home.png)
+
+### Storefront Sign In
+
+![Storefront Sign In](docs/screenshots/sign-in.png)
+
+### Vendure Admin Dashboard
+
+![Vendure Admin Dashboard](docs/screenshots/dashboard.png)
+
 ## Project Structure
 
 This is a monorepo using npm workspaces:
